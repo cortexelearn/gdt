@@ -1,0 +1,14 @@
+{
+  "name": "CortexEdge — Geometric Dimensioning & Tolerancing",
+  "short_name": "GD&T Track",
+  "description": "Self-paced GD&T training per ASME Y14.5-2018 — 14 lessons, final exam, and certificate. Free, offline-capable, ad-free.",
+  "start_url": "/gdt/",
+  "scope": "/gdt/",
+  "display": "standalone",
+  "background_color": "#1a1208",
+  "theme_color": "#1a1208",
+  "icons": [
+    { "src": "icons/icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

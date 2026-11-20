@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cortexedge-gdt-v1';
+const CACHE_NAME = 'cortexedge-gdt-v2';
 const CORE = [
   './',
   './index.html',

@@ -1,6 +1,6 @@
 // Cache Storage is shared by every app on this origin. Only manage this worker's versions.
 const CACHE_PREFIX = 'cortexedge-gdt-v';
-const CACHE_VERSION = 6;
+const CACHE_VERSION = 7;
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const isOlderAppCache = (key) => {
   if (!key.startsWith(CACHE_PREFIX)) return false;
@@ -11,6 +11,9 @@ const matchAppCache = (request) => caches.match(request, { cacheName: CACHE_NAME
 const CORE = [
   './',
   './index.html',
+  './course.app.js',
+  './vendor/react.js',
+  './vendor/react-dom.js',
   './manifest.json',
   './icons/icon192.png',
   './icons/icon512.png'

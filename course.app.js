@@ -426,7 +426,7 @@ const GDT_LESSONS = [{
       "label": "FCFs, datums & the control hierarchy (Turn2Engineering)",
       "url": "https://turn2engineering.com/mechanical-engineering/mechanical-design/gdt"
     }],
-    "expansion": "The three orientation symbols are one control at three angles: parallelism (0°), perpendicularity (90°), angularity (any basic angle). Two rules to internalize: orientation **always needs a datum** (tilt is meaningless without a reference), and an orientation zone on a surface **also caps that surface's form** — two parallel planes 0.1 apart can't contain a surface wavier than 0.1. That hierarchy (location ⊃ orientation ⊃ form) is why tolerances must loosen as you move down the refinement chain, never tighten."
+    "expansion": "The three orientation symbols are one control at three angles: parallelism (0°), perpendicularity (90°), angularity (any basic angle). Two rules to internalize: orientation **always needs a datum** (tilt is meaningless without a reference), and an orientation zone on a surface **also caps that surface's form** — two parallel planes 0.1 apart can't contain a surface wavier than 0.1. That hierarchy (location ⊃ orientation ⊃ form) is why a refinement must impose a tighter requirement on the characteristic it refines. For the same surface, a flatness requirement that is looser than the surface parallelism zone adds no form restriction."
   },
   "content": [{
     "type": "p",
